@@ -4,47 +4,38 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Calculator</title>
-    <script
-      src="https://code.jquery.com/jquery-3.7.1.js"
-      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
-      crossorigin="anonymous"
-    ></script>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="calculator" role="application" aria-label="Calculator">
-      <div class="display" id="display" aria-live="polite">
-        <div class="formula" id="formula">&nbsp;</div>
-        <div class="value" id="value">0</div>
-      </div>
-      <div class="keys">
-        <button class="key func" data-action="clear">C</button>
-        <button class="key func" data-action="back">⌫</button>
-        <button class="key func" data-action="percent">%</button>
-        <button class="key op" data-action="/">÷</button>
-
-        <button class="key" data-action="7">7</button>
-        <button class="key" data-action="8">8</button>
-        <button class="key" data-action="9">9</button>
-        <button class="key op" data-action="*">×</button>
-
-        <button class="key" data-action="4">4</button>
-        <button class="key" data-action="5">5</button>
-        <button class="key" data-action="6">6</button>
-        <button class="key op" data-action="-">−</button>
-
-        <button class="key" data-action="1">1</button>
-        <button class="key" data-action="2">2</button>
-        <button class="key" data-action="3">3</button>
-        <button class="key op" data-action="+">+</button>
-
-        <button></button>
-        <button class="key zero" data-action="0">0</button>
-        <button class="key" data-action=".">.</button>
-        <button class="key equal" data-action="=">=</button>
+    <div class="calculator">
+      <div class="display" id="display">0</div>
+ <div class="buttons">
+            
+            <button class="btn clear" data-action="clear">C</button>
+            <button class="btn operator" data-action="operator" data-value="/">÷</button>
+            <button class="btn operator" data-action="operator" data-value="*">×</button>
+            <button class="btn operator" data-action="operator" data-value="-">-</button>
+                        
+            <button class="btn number" data-action="number" data-value="7">7</button>
+            <button class="btn number" data-action="number" data-value="8">8</button>
+            <button class="btn number" data-action="number" data-value="9">9</button>
+            <button class="btn operator" data-action="operator" data-value="+">+</button>
+            
+            <button class="btn number" data-action="number" data-value="4">4</button>
+            <button class="btn number" data-action="number" data-value="5">5</button>
+            <button class="btn number" data-action="number" data-value="6">6</button>
+            <button class="btn number" data-action="number" data-value="1">1</button>
+            
+            <button class="btn number" data-action="number" data-value="2">2</button>
+            <button class="btn number" data-action="number" data-value="3">3</button>
+            
+            <button class="btn number zero" data-action="number" data-value="0">0</button>
+            <button class="btn equals" data-action="equals">=</button>
+            
+        </div>
       </div>
     </div>
-    <script src="main.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="main.js"></script>
   </body>
 </html>

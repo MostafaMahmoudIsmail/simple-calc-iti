@@ -1,60 +1,104 @@
 * {
-  padding: 0;
   margin: 0;
+  padding: 0;
   box-sizing: border-box;
 }
 
 body {
+  font-family: Arial, sans-serif;
+  background: rgb(155, 153, 153);
+  min-height: 100vh;
   display: flex;
-  align-items: center;
   justify-content: center;
-  height: 100vh;
-}
-
-.display {
-  background-color: rgb(138, 136, 136);
-  margin-bottom: 15px;
-  padding: 20px;
-  font-size: 2rem;
-  text-align: right;
-  border-radius: 8px;
+  align-items: center;
 }
 
 .calculator {
-  width: 420px;
-  border: 2px solid black;
-  padding: 25px;
+  background: #333;
   border-radius: 15px;
-  background: linear-gradient(
-    180deg,
-    rgba(255, 255, 255, 0.02),
-    rgba(0, 0, 0, 0.02)
-  );
-  box-shadow: 0 10px 35px rgba(2, 6, 23, 0.6);
-  backdrop-filter: blur(6px);
-  border: 1px solid rgba(255, 255, 255, 0.04);
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  width: 300px;
 }
 
-.calculator .keys {
+.display {
+  background: #000;
+  color: #fff;
+  font-size: 2em;
+  text-align: right;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+
+.buttons {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 12px;
+  gap: 10px;
 }
 
-.calculator .keys button {
-  height: 80px;
-  font-size: 1.6rem;
-  border-radius: 10px;
+
+.btn {
   border: none;
+  border-radius: 8px;
+  font-size: 1.2em;
+  padding: 20px;
   cursor: pointer;
-  background: #e0e0e0;
-  transition: all 0.1s ease;
+  transition: all 0.2s ease;
+  font-weight: bold;
 }
 
-.calculator .keys button:active {
-  transform: scale(0.95);
+.btn:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
 }
 
-.calculator .keys button:hover {
-  background-color: #bdbdbd;
+.btn.number {
+  background: #666;
+  color: white;
+}
+
+.btn.number:hover {
+  background: #777;
+}
+
+
+.btn.operator {
+  background: #ff9500;
+  color: white;
+}
+
+.btn.operator:hover {
+  background: #ffb143;
+}
+
+
+.btn.clear {
+  background: #ff3333;
+  color: white;
+}
+
+.btn.clear:hover {
+  background: #ff5555;
+}
+
+
+.btn.equals {
+  background: #ff9500;
+  color: white;
+  grid-column: span 2;
+}
+
+.btn.equals:hover {
+  background: #ffb143;
+}
+
+.btn.zero {
+  grid-column: span 2;
 }
